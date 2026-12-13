@@ -1,0 +1,12 @@
+{
+  "name": "حروب الضوء الواقعية - AR Laser Tag",
+  "short_name": "حروب الضوء",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#050811",
+  "theme_color": "#00f3ff",
+  "lang": "ar",
+  "dir": "rtl"
+}
+
