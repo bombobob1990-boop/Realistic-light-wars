@@ -37,7 +37,7 @@ jobs:
       - name: Initialize Capacitor and Android Project
         run: |
           npm init -y
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           npx cap init "حروب الضوء الواقعية" "com.lasertag.arwars" --web-dir www
           npx cap add android
 
